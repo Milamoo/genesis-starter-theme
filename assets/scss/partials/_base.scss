@@ -1,0 +1,89 @@
+// Reset and base styles
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: $font-size-base;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: $text-color;
+  background-color: $background-color;
+}
+
+// Links
+a {
+  color: $primary-color;
+  text-decoration: none;
+  @include transition(color);
+
+  &:hover,
+  &:focus {
+    color: darken($primary-color, 10%);
+    text-decoration: underline;
+  }
+}
+
+// Images
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+// Lists
+ul,
+ol {
+  margin: 0 0 $spacing-unit;
+  padding-left: $spacing-large;
+}
+
+// Tables
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: $spacing-unit;
+}
+
+th,
+td {
+  padding: $spacing-small;
+  text-align: left;
+  border-bottom: 1px solid $border-color;
+}
+
+// Accessibility
+.screen-reader-text {
+  @include visually-hidden;
+}
+
+// WordPress alignment classes
+.alignleft {
+  float: left;
+  margin: 0 $spacing-unit $spacing-unit 0;
+}
+
+.alignright {
+  float: right;
+  margin: 0 0 $spacing-unit $spacing-unit;
+}
+
+.aligncenter {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.alignnone {
+  margin: 0 0 $spacing-unit;
+}

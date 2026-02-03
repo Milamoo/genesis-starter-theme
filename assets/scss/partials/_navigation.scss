@@ -1,0 +1,164 @@
+// Navigation
+.nav-primary {
+  // Flex positioning handled in _header.scss
+  
+  .wrap {
+    padding: 0;
+     justify-content: flex-end; 
+  }
+}
+
+// Desktop navigation (horizontal, inline with header)
+.genesis-nav-menu {
+  @include clearfix;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+
+  .menu-item {
+    display: inline-block;
+    position: relative;
+
+    a {
+      display: block;
+      padding: $spacing-small $spacing-unit;
+      color: $secondary-color;
+      text-decoration: none;
+      @include transition(color);
+      font-weight: 500;
+
+      &:hover,
+      &:focus {
+        color: $primary-color;
+        text-decoration: none;
+      }
+    }
+
+    &.current-menu-item > a,
+    &.current-page-ancestor > a {
+      color: $primary-color;
+    }
+  }
+
+  // Dropdowns
+  .sub-menu {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    min-width: 200px;
+    background-color: $background-color;
+    border: 1px solid $border-color;
+    border-radius: $border-radius-base;
+    list-style: none;
+    margin: 0;
+    padding: $spacing-small 0;
+    opacity: 0;
+    visibility: hidden;
+    @include transition(opacity, 0.2s, ease);
+    @include box-shadow(0, 4px, 12px, rgba(0, 0, 0, 0.1));
+    z-index: 100;
+
+    .menu-item {
+      display: block;
+
+      a {
+        padding: $spacing-small $spacing-unit;
+        color: $text-color;
+
+        &:hover,
+        &:focus {
+          color: $primary-color;
+          background-color: $background-light-color;
+        }
+      }
+      
+      &.current-menu-item > a {
+        color: $primary-color;
+        background-color: $background-light-color;
+      }
+    }
+
+    // Nested dropdowns
+    .sub-menu {
+      left: 100%;
+      top: 0;
+    }
+  }
+
+  .menu-item:hover > .sub-menu,
+  .menu-item:focus-within > .sub-menu {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+// Mobile menu toggle
+.menu-toggle {
+  display: none;
+
+  @include respond-to(mobile) {
+    display: block;
+    padding: $spacing-small $spacing-unit;
+    background-color: $secondary-color;
+    color: $background-color;
+    border: none;
+    border-radius: $border-radius-base;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    font-size: 0.9375rem;
+    font-weight: 600;
+
+    &:hover,
+    &:focus {
+      background-color: lighten($secondary-color, 10%);
+    }
+    
+    &::after {
+      content: " ☰";
+      margin-left: $spacing-small;
+    }
+    
+    &.activated::after {
+      content: " ✕";
+    }
+  }
+}
+
+// Responsive menu
+@include respond-to(mobile) {
+  .genesis-nav-menu {
+    display: none;
+    margin-top: $spacing-small;
+
+    &.activated {
+      display: block;
+    }
+
+    .menu-item {
+      display: block;
+
+      a {
+        padding: $spacing-small $spacing-unit;
+        border-top: 1px solid $border-color;
+        color: $text-color;
+      }
+    }
+
+    .sub-menu {
+      position: static;
+      opacity: 1;
+      visibility: visible;
+      background-color: $background-light-color;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+
+      a {
+        padding-left: $spacing-large;
+        border-color: lighten($border-color, 5%);
+      }
+    }
+  }
+}

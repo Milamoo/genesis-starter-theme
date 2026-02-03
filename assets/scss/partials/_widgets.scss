@@ -1,0 +1,119 @@
+// Widgets
+.widget {
+  margin-bottom: $spacing-large;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.widget-title {
+  font-size: $h4-size;
+  margin-bottom: $spacing-unit;
+  font-weight: 700;
+}
+
+.widget ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    padding: $spacing-small 0;
+    border-bottom: 1px solid $border-color;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    a {
+      display: block;
+      text-decoration: none;
+
+      &:hover,
+      &:focus {
+        color: $primary-color;
+      }
+    }
+  }
+
+  // Nested lists
+  ul {
+    margin-left: $spacing-unit;
+    margin-top: $spacing-small;
+  }
+}
+
+// Search widget
+.widget_search {
+  .search-form {
+    position: relative;
+  }
+
+  input[type="search"] {
+    width: 100%;
+    padding-right: 50px;
+  }
+
+  .search-submit {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    padding: 0 $spacing-unit;
+  }
+}
+
+// Recent posts widget
+.widget_recent_entries {
+  .post-date {
+    display: block;
+    font-size: 0.875rem;
+    color: $text-light-color;
+    margin-top: $spacing-small;
+  }
+}
+
+// Tag cloud widget
+.widget_tag_cloud {
+  .tagcloud {
+    a {
+      display: inline-block;
+      padding: $spacing-small $spacing-unit;
+      margin: 0 $spacing-small $spacing-small 0;
+      background-color: $background-light-color;
+      border-radius: $border-radius-base;
+      font-size: 0.875rem !important;
+      text-decoration: none;
+
+      &:hover,
+      &:focus {
+        background-color: $primary-color;
+        color: $background-color;
+      }
+    }
+  }
+}
+
+// Calendar widget
+.widget_calendar {
+  table {
+    width: 100%;
+  }
+
+  caption {
+    font-weight: 700;
+    margin-bottom: $spacing-small;
+  }
+
+  th,
+  td {
+    text-align: center;
+    padding: $spacing-small;
+  }
+
+  #today {
+    background-color: $primary-color;
+    color: $background-color;
+  }
+}

@@ -1,0 +1,148 @@
+// Services Section
+.services-section {
+  padding: $spacing-xlarge 0;
+}
+
+.services-bg-white {
+  background-color: $background-color;
+}
+
+.services-bg-light {
+  background-color: $background-light-color;
+}
+
+.services-bg-dark {
+  background-color: $secondary-color;
+  color: $background-color;
+  
+  .services-heading {
+    color: $background-color;
+  }
+  
+  .service-title {
+    color: $background-color;
+  }
+}
+
+.services-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto $spacing-xlarge;
+}
+
+.services-heading {
+  margin-bottom: $spacing-unit;
+}
+
+.services-description {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.services-grid {
+  display: grid;
+  gap: $spacing-large;
+  
+  &.services-columns-2 {
+    @include respond-to(tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  &.services-columns-3 {
+    @include respond-to(tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    @include respond-to(desktop) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  &.services-columns-4 {
+    @include respond-to(tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    @include respond-to(desktop) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+}
+
+.service-item {
+  background-color: $background-color;
+  padding: $spacing-large;
+  border-radius: $border-radius-base;
+  text-align: center;
+  @include box-shadow(0, 2px, 8px, rgba(0, 0, 0, 0.08));
+  @include transition(transform);
+  
+  &:hover {
+    transform: translateY(-5px);
+    @include box-shadow(0, 8px, 20px, rgba(0, 0, 0, 0.12));
+  }
+  
+  .services-bg-dark & {
+    background-color: lighten($secondary-color, 10%);
+  }
+}
+
+.service-icon {
+  margin-bottom: $spacing-unit;
+  
+  img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+  }
+}
+
+.service-title {
+  font-size: $h4-size;
+  margin-bottom: $spacing-unit;
+}
+
+.service-description {
+  margin-bottom: $spacing-medium;
+  
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-small;
+  color: $primary-color;
+  font-weight: 600;
+  text-decoration: none;
+  @include transition(gap);
+  
+  &:hover {
+    gap: $spacing-unit;
+    text-decoration: none;
+  }
+}
+
+.service-link-arrow {
+  @include transition(transform);
+}
+
+.service-link:hover .service-link-arrow {
+  transform: translateX(4px);
+}
+
+.services-footer {
+  margin-top: $spacing-xlarge;
+  text-align: center;
+}
+
+.services-button {
+  display: inline-block;
+}

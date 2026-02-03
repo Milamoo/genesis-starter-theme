@@ -1,0 +1,91 @@
+// About Section
+.about-section {
+  padding: $spacing-xlarge 0;
+}
+
+.about-bg-white {
+  background-color: $background-color;
+}
+
+.about-bg-light {
+  background-color: $background-light-color;
+}
+
+.about-bg-dark {
+  background-color: $secondary-color;
+  color: $background-color;
+  
+  .about-heading {
+    color: $background-color;
+  }
+}
+
+.about-container {
+  display: grid;
+  gap: $spacing-xlarge;
+  align-items: center;
+  
+  @include respond-to(desktop) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.about-image {
+  width: 100%;
+  height: auto;
+  border-radius: $border-radius-base;
+  @include box-shadow(0, 4px, 12px, rgba(0, 0, 0, 0.1));
+}
+
+.about-heading {
+  margin-bottom: $spacing-medium;
+}
+
+.about-content {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  margin-bottom: $spacing-large;
+  
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: $spacing-large;
+  margin-bottom: $spacing-large;
+}
+
+.about-stat-item {
+  text-align: center;
+  padding: $spacing-unit;
+}
+
+.about-stat-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: $primary-color;
+  line-height: 1;
+  margin-bottom: $spacing-small;
+  
+  .about-bg-dark & {
+    color: $accent-color;
+  }
+}
+
+.about-stat-label {
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: $text-light-color;
+  
+  .about-bg-dark & {
+    color: rgba($background-color, 0.8);
+  }
+}
+
+.about-button {
+  margin-top: $spacing-unit;
+}

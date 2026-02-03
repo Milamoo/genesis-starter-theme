@@ -1,0 +1,62 @@
+/*
+Theme Name: Genesis Starter Theme
+Theme URI: https://yoursite.com
+Description: A custom Genesis child theme with SASS/Gulp workflow
+Author: Your Name
+Author URI: https://yoursite.com
+Template: genesis
+Version: 1.0.0
+Text Domain: genesis-starter
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+*/
+
+// Branding variables (auto-generated from branding-config.php)
+@import 'partials/branding-variables';
+
+// Mixins
+@import 'partials/mixins';
+
+// Base styles
+@import 'partials/base';
+
+// Typography
+@import 'partials/typography';
+
+// Layout
+@import 'partials/layout';
+
+// Header
+@import 'partials/header';
+
+// Navigation
+@import 'partials/navigation';
+
+// Content
+@import 'partials/content';
+
+// Sidebar
+@import 'partials/sidebar';
+
+// Footer
+@import 'partials/footer';
+
+// Widgets
+@import 'partials/widgets';
+
+// Forms
+@import 'partials/forms';
+
+// Buttons
+@import 'partials/buttons';
+
+// Media queries
+@import 'partials/media-queries';
+
+// ACF Flexible Content Blocks
+@import 'partials/block-hero';
+@import 'partials/block-intro';
+@import 'partials/block-services';
+@import 'partials/block-about';
+@import 'partials/block-blog';
+@import 'partials/block-cta';

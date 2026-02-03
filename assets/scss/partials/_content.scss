@@ -1,0 +1,150 @@
+// Entry
+.entry {
+  margin-bottom: $spacing-xlarge;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Entry header
+.entry-header {
+  margin-bottom: $spacing-unit;
+}
+
+.entry-title {
+  margin-bottom: $spacing-small;
+
+  a {
+    color: $secondary-color;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: $primary-color;
+      text-decoration: none;
+    }
+  }
+}
+
+// Entry meta
+.entry-meta {
+  font-size: 0.875rem;
+  color: $text-light-color;
+  margin-bottom: $spacing-unit;
+
+  a {
+    color: $text-light-color;
+
+    &:hover,
+    &:focus {
+      color: $primary-color;
+    }
+  }
+}
+
+// Entry content
+.entry-content {
+  @include clearfix;
+  margin-bottom: $spacing-unit;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Featured image
+.featured-image {
+  margin-bottom: $spacing-unit;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+// Entry footer
+.entry-footer {
+  padding-top: $spacing-unit;
+  border-top: 1px solid $border-color;
+
+  .entry-meta {
+    margin-bottom: 0;
+  }
+}
+
+// Pagination
+.pagination {
+  @include clearfix;
+  margin: $spacing-large 0;
+
+  a,
+  .active {
+    display: inline-block;
+    padding: $spacing-small $spacing-unit;
+    margin-right: $spacing-small;
+    background-color: $background-light-color;
+    border-radius: $border-radius-base;
+    text-decoration: none;
+  }
+
+  a {
+    &:hover,
+    &:focus {
+      background-color: $primary-color;
+      color: $background-color;
+    }
+  }
+
+  .active {
+    background-color: $primary-color;
+    color: $background-color;
+  }
+}
+
+// Comments
+.comment-respond {
+  margin-top: $spacing-large;
+}
+
+.comment-list {
+  list-style: none;
+  padding: 0;
+
+  .comment {
+    margin-bottom: $spacing-large;
+    padding-bottom: $spacing-large;
+    border-bottom: 1px solid $border-color;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  .comment-author {
+    margin-bottom: $spacing-small;
+    font-weight: 700;
+  }
+
+  .comment-meta {
+    font-size: 0.875rem;
+    color: $text-light-color;
+    margin-bottom: $spacing-unit;
+  }
+
+  .comment-content {
+    margin-bottom: $spacing-unit;
+  }
+
+  .reply {
+    font-size: 0.875rem;
+  }
+
+  // Nested comments
+  .children {
+    list-style: none;
+    margin-left: $spacing-large;
+    margin-top: $spacing-large;
+  }
+}

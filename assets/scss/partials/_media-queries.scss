@@ -1,0 +1,83 @@
+// Mobile adjustments
+@include respond-to(mobile) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  .site-header .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .widget-area.header-widget-area {
+    width: 100%;
+    text-align: left;
+    padding-left: 0;
+    margin-top: $spacing-unit;
+  }
+
+  .content,
+  .sidebar {
+    width: 100%;
+    float: none;
+    padding: 0;
+  }
+
+  .footer-widgets .widget-area {
+    width: 100%;
+    padding-right: 0;
+  }
+}
+
+// Tablet adjustments
+@include respond-to(tablet) {
+  .site-inner {
+    padding: $spacing-xlarge 0;
+  }
+}
+
+// Desktop and up
+@include respond-to(desktop) {
+  // Any desktop-specific styles
+}
+
+// Wide screens
+@include respond-to(wide) {
+  .site-container {
+    max-width: $breakpoint-wide;
+  }
+}
+
+// Print styles
+@media print {
+  .site-header,
+  .nav-primary,
+  .sidebar,
+  .footer-widgets,
+  .site-footer,
+  .comment-respond {
+    display: none;
+  }
+
+  .content {
+    width: 100%;
+    float: none;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+  }
+
+  a[href^="#"]::after,
+  a[href^="javascript:"]::after {
+    content: "";
+  }
+}

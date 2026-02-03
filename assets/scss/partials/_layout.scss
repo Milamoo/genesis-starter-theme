@@ -1,0 +1,114 @@
+// Site container
+.site-container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  
+  // Full width for flexible content pages
+  .page-template-flexible-content & {
+    max-width: 100%;
+  }
+}
+
+// Site inner
+.site-inner {
+  @include clearfix;
+  padding: 0; // Remove padding for full-width sections
+  margin: 0 auto;
+  
+  // Add padding only for non-flexible-content pages
+  .page:not(.page-template-flexible-content) &,
+  .single & {
+    padding: $spacing-large 0;
+    max-width: $container-max-width;
+  }
+}
+
+// Content and sidebar layout
+.content-sidebar-wrap {
+  @include clearfix;
+  
+  // Only apply max-width for non-flexible-content pages
+  .page:not(.page-template-flexible-content) &,
+  .single & {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 $spacing-unit;
+  }
+}
+
+.content {
+  width: 100%;
+
+  @include respond-to(desktop) {
+    // Only apply sidebar layout on single blog posts
+    .content-sidebar &,
+    .sidebar-content & {
+      float: left;
+      width: 65%;
+      padding-right: $spacing-large;
+    }
+    
+    .sidebar-content & {
+      float: right;
+      padding-right: 0;
+      padding-left: $spacing-large;
+    }
+  }
+  
+  // For flexible content pages, remove any constraints
+  .page-template-flexible-content & {
+    max-width: 100%;
+    padding: 0;
+    float: none;
+  }
+}
+
+.sidebar {
+  width: 100%;
+
+  @include respond-to(desktop) {
+    .content-sidebar &,
+    .sidebar-content & {
+      float: right;
+      width: 35%;
+    }
+    
+    .sidebar-content & {
+      float: left;
+    }
+  }
+}
+
+// Full width content (default for pages)
+.full-width-content {
+  .content {
+    width: 100%;
+    float: none;
+  }
+  
+  // For regular pages (not flexible content)
+  .page:not(.page-template-flexible-content) & {
+    .content {
+      max-width: $container-max-width;
+      margin: 0 auto;
+      padding: 0 $spacing-unit;
+    }
+    
+    .content-sidebar-wrap {
+      max-width: $container-max-width;
+      margin: 0 auto;
+    }
+  }
+}
+
+// Wraps - only constrain when needed
+.wrap {
+  @include container;
+}
+
+// Add container class for sections that need it
+.section-container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $spacing-unit;
+}

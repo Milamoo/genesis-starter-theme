@@ -1,0 +1,69 @@
+// Site header
+.site-header {
+  background-color: $background-color;
+  border-bottom: 1px solid $border-color;
+  padding: $spacing-unit 0;
+
+  .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+}
+
+// Title area (Logo)
+.title-area {
+  flex: 0 0 auto;
+  
+  @include respond-to(mobile) {
+    flex: 1 1 auto;
+  }
+}
+
+.site-title {
+  margin: 0;
+  font-size: $h3-size;
+  font-weight: 700;
+  line-height: 1.2;
+
+  a {
+    color: $secondary-color;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: $primary-color;
+      text-decoration: none;
+    }
+  }
+  
+  img {
+    max-height: 60px;
+    width: auto;
+    vertical-align: middle;
+  }
+}
+
+.site-description {
+  margin: 0;
+  font-size: 0.875rem;
+  color: $text-light-color;
+  font-weight: 400;
+}
+
+// Navigation in header (desktop)
+.nav-primary {
+  flex: 1 1 auto;
+  text-align: right;
+  
+  @include respond-to(mobile) {
+    flex: 0 0 100%;
+    order: 3;
+    margin-top: $spacing-small;
+  }
+  
+  .wrap {
+    padding: 0;
+  }
+}

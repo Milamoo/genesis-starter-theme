@@ -1,0 +1,502 @@
+[
+  {
+    "key": "group_flexible_content",
+    "title": "Flexible Content",
+    "fields": [
+      {
+        "key": "field_flexible_content",
+        "label": "Page Sections",
+        "name": "flexible_content",
+        "type": "flexible_content",
+        "instructions": "Add and arrange sections for your page",
+        "required": 0,
+        "button_label": "Add Section",
+        "layouts": {
+          "layout_hero": {
+            "key": "layout_hero",
+            "name": "hero",
+            "label": "Hero Section",
+            "display": "block",
+            "sub_fields": [
+              {
+                "key": "field_hero_heading",
+                "label": "Heading",
+                "name": "hero_heading",
+                "type": "text",
+                "required": 1
+              },
+              {
+                "key": "field_hero_subheading",
+                "label": "Subheading",
+                "name": "hero_subheading",
+                "type": "text"
+              },
+              {
+                "key": "field_hero_description",
+                "label": "Description",
+                "name": "hero_description",
+                "type": "wysiwyg",
+                "toolbar": "basic",
+                "media_upload": 0
+              },
+              {
+                "key": "field_hero_button_text",
+                "label": "Button Text",
+                "name": "hero_button_text",
+                "type": "text"
+              },
+              {
+                "key": "field_hero_button_link",
+                "label": "Button Link",
+                "name": "hero_button_link",
+                "type": "url"
+              },
+              {
+                "key": "field_hero_background_image",
+                "label": "Background Image",
+                "name": "hero_background_image",
+                "type": "image",
+                "return_format": "array",
+                "preview_size": "medium"
+              },
+              {
+                "key": "field_hero_overlay_opacity",
+                "label": "Overlay Opacity",
+                "name": "hero_overlay_opacity",
+                "type": "range",
+                "min": 0,
+                "max": 1,
+                "step": 0.1,
+                "default_value": 0.5
+              },
+              {
+                "key": "field_hero_text_alignment",
+                "label": "Text Alignment",
+                "name": "hero_text_alignment",
+                "type": "select",
+                "choices": {
+                  "left": "Left",
+                  "center": "Center",
+                  "right": "Right"
+                },
+                "default_value": "center"
+              },
+              {
+                "key": "field_hero_min_height",
+                "label": "Minimum Height",
+                "name": "hero_min_height",
+                "type": "text",
+                "default_value": "500px",
+                "placeholder": "500px"
+              }
+            ]
+          },
+          "layout_intro": {
+            "key": "layout_intro",
+            "name": "intro",
+            "label": "Intro Section",
+            "display": "block",
+            "sub_fields": [
+              {
+                "key": "field_intro_heading",
+                "label": "Heading",
+                "name": "intro_heading",
+                "type": "text",
+                "required": 1
+              },
+              {
+                "key": "field_intro_content",
+                "label": "Content",
+                "name": "intro_content",
+                "type": "wysiwyg"
+              },
+              {
+                "key": "field_intro_image",
+                "label": "Image",
+                "name": "intro_image",
+                "type": "image",
+                "return_format": "array",
+                "preview_size": "medium"
+              },
+              {
+                "key": "field_intro_image_position",
+                "label": "Image Position",
+                "name": "intro_image_position",
+                "type": "select",
+                "choices": {
+                  "left": "Left",
+                  "right": "Right"
+                },
+                "default_value": "right"
+              },
+              {
+                "key": "field_intro_button_text",
+                "label": "Button Text",
+                "name": "intro_button_text",
+                "type": "text"
+              },
+              {
+                "key": "field_intro_button_link",
+                "label": "Button Link",
+                "name": "intro_button_link",
+                "type": "url"
+              },
+              {
+                "key": "field_intro_background_color",
+                "label": "Background Color",
+                "name": "intro_background_color",
+                "type": "select",
+                "choices": {
+                  "white": "White",
+                  "light": "Light Gray",
+                  "dark": "Dark"
+                },
+                "default_value": "white"
+              }
+            ]
+          },
+          "layout_services": {
+            "key": "layout_services",
+            "name": "services",
+            "label": "Services Section",
+            "display": "block",
+            "sub_fields": [
+              {
+                "key": "field_services_heading",
+                "label": "Heading",
+                "name": "services_heading",
+                "type": "text"
+              },
+              {
+                "key": "field_services_description",
+                "label": "Description",
+                "name": "services_description",
+                "type": "wysiwyg",
+                "toolbar": "basic"
+              },
+              {
+                "key": "field_services_items",
+                "label": "Services",
+                "name": "services_items",
+                "type": "repeater",
+                "button_label": "Add Service",
+                "sub_fields": [
+                  {
+                    "key": "field_service_icon",
+                    "label": "Icon",
+                    "name": "icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail"
+                  },
+                  {
+                    "key": "field_service_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "required": 1
+                  },
+                  {
+                    "key": "field_service_description",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea"
+                  },
+                  {
+                    "key": "field_service_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                  }
+                ]
+              },
+              {
+                "key": "field_services_columns",
+                "label": "Columns",
+                "name": "services_columns",
+                "type": "select",
+                "choices": {
+                  "2": "2 Columns",
+                  "3": "3 Columns",
+                  "4": "4 Columns"
+                },
+                "default_value": "3"
+              },
+              {
+                "key": "field_services_background_color",
+                "label": "Background Color",
+                "name": "services_background_color",
+                "type": "select",
+                "choices": {
+                  "white": "White",
+                  "light": "Light Gray",
+                  "dark": "Dark"
+                },
+                "default_value": "light"
+              }
+            ]
+          },
+          "layout_about": {
+            "key": "layout_about",
+            "name": "about",
+            "label": "About Section",
+            "display": "block",
+            "sub_fields": [
+              {
+                "key": "field_about_heading",
+                "label": "Heading",
+                "name": "about_heading",
+                "type": "text",
+                "required": 1
+              },
+              {
+                "key": "field_about_content",
+                "label": "Content",
+                "name": "about_content",
+                "type": "wysiwyg"
+              },
+              {
+                "key": "field_about_image",
+                "label": "Image",
+                "name": "about_image",
+                "type": "image",
+                "return_format": "array",
+                "preview_size": "medium"
+              },
+              {
+                "key": "field_about_stats",
+                "label": "Statistics",
+                "name": "about_stats",
+                "type": "repeater",
+                "button_label": "Add Stat",
+                "sub_fields": [
+                  {
+                    "key": "field_stat_number",
+                    "label": "Number",
+                    "name": "number",
+                    "type": "text",
+                    "required": 1,
+                    "placeholder": "100+"
+                  },
+                  {
+                    "key": "field_stat_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "required": 1,
+                    "placeholder": "Happy Clients"
+                  }
+                ]
+              },
+              {
+                "key": "field_about_button_text",
+                "label": "Button Text",
+                "name": "about_button_text",
+                "type": "text"
+              },
+              {
+                "key": "field_about_button_link",
+                "label": "Button Link",
+                "name": "about_button_link",
+                "type": "url"
+              },
+              {
+                "key": "field_about_background_color",
+                "label": "Background Color",
+                "name": "about_background_color",
+                "type": "select",
+                "choices": {
+                  "white": "White",
+                  "light": "Light Gray",
+                  "dark": "Dark"
+                },
+                "default_value": "white"
+              }
+            ]
+          },
+          "layout_blog": {
+            "key": "layout_blog",
+            "name": "blog",
+            "label": "Latest Blog Posts",
+            "display": "block",
+            "sub_fields": [
+              {
+                "key": "field_blog_heading",
+                "label": "Heading",
+                "name": "blog_heading",
+                "type": "text",
+                "default_value": "Latest News"
+              },
+              {
+                "key": "field_blog_description",
+                "label": "Description",
+                "name": "blog_description",
+                "type": "wysiwyg",
+                "toolbar": "basic"
+              },
+              {
+                "key": "field_blog_posts_count",
+                "label": "Number of Posts",
+                "name": "blog_posts_count",
+                "type": "number",
+                "default_value": 3,
+                "min": 1,
+                "max": 12
+              },
+              {
+                "key": "field_blog_show_excerpt",
+                "label": "Show Excerpt",
+                "name": "blog_show_excerpt",
+                "type": "true_false",
+                "default_value": 1
+              },
+              {
+                "key": "field_blog_show_date",
+                "label": "Show Date",
+                "name": "blog_show_date",
+                "type": "true_false",
+                "default_value": 1
+              },
+              {
+                "key": "field_blog_show_author",
+                "label": "Show Author",
+                "name": "blog_show_author",
+                "type": "true_false",
+                "default_value": 1
+              },
+              {
+                "key": "field_blog_button_text",
+                "label": "Button Text",
+                "name": "blog_button_text",
+                "type": "text",
+                "placeholder": "View All Posts"
+              },
+              {
+                "key": "field_blog_button_link",
+                "label": "Button Link",
+                "name": "blog_button_link",
+                "type": "url"
+              },
+              {
+                "key": "field_blog_background_color",
+                "label": "Background Color",
+                "name": "blog_background_color",
+                "type": "select",
+                "choices": {
+                  "white": "White",
+                  "light": "Light Gray",
+                  "dark": "Dark"
+                },
+                "default_value": "light"
+              }
+            ]
+          },
+          "layout_cta": {
+            "key": "layout_cta",
+            "name": "cta",
+            "label": "Call to Action",
+            "display": "block",
+            "sub_fields": [
+              {
+                "key": "field_cta_heading",
+                "label": "Heading",
+                "name": "cta_heading",
+                "type": "text",
+                "required": 1
+              },
+              {
+                "key": "field_cta_description",
+                "label": "Description",
+                "name": "cta_description",
+                "type": "wysiwyg",
+                "toolbar": "basic"
+              },
+              {
+                "key": "field_cta_primary_button_text",
+                "label": "Primary Button Text",
+                "name": "cta_primary_button_text",
+                "type": "text"
+              },
+              {
+                "key": "field_cta_primary_button_link",
+                "label": "Primary Button Link",
+                "name": "cta_primary_button_link",
+                "type": "url"
+              },
+              {
+                "key": "field_cta_secondary_button_text",
+                "label": "Secondary Button Text",
+                "name": "cta_secondary_button_text",
+                "type": "text"
+              },
+              {
+                "key": "field_cta_secondary_button_link",
+                "label": "Secondary Button Link",
+                "name": "cta_secondary_button_link",
+                "type": "url"
+              },
+              {
+                "key": "field_cta_background_image",
+                "label": "Background Image",
+                "name": "cta_background_image",
+                "type": "image",
+                "return_format": "array",
+                "preview_size": "medium"
+              },
+              {
+                "key": "field_cta_background_color",
+                "label": "Background Color",
+                "name": "cta_background_color",
+                "type": "select",
+                "choices": {
+                  "primary": "Primary Color",
+                  "secondary": "Secondary Color",
+                  "dark": "Dark",
+                  "light": "Light Gray"
+                },
+                "default_value": "primary"
+              },
+              {
+                "key": "field_cta_text_color",
+                "label": "Text Color",
+                "name": "cta_text_color",
+                "type": "select",
+                "choices": {
+                  "white": "White",
+                  "dark": "Dark"
+                },
+                "default_value": "white"
+              },
+              {
+                "key": "field_cta_overlay_opacity",
+                "label": "Overlay Opacity (when using background image)",
+                "name": "cta_overlay_opacity",
+                "type": "range",
+                "min": 0,
+                "max": 1,
+                "step": 0.1,
+                "default_value": 0.7
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "page_template",
+          "operator": "==",
+          "value": "page-templates/flexible-content.php"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  }
+]

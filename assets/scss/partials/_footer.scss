@@ -1,0 +1,56 @@
+// Footer widgets
+.footer-widgets {
+  background-color: $background-light-color;
+  border-top: 1px solid $border-color;
+  padding: $spacing-xlarge 0;
+
+  .wrap {
+    @include clearfix;
+  }
+
+  .widget-area {
+    float: left;
+    width: 100%;
+    margin-bottom: $spacing-large;
+
+    @include respond-to(tablet) {
+      width: 33.33%;
+      padding-right: $spacing-large;
+      margin-bottom: 0;
+
+      &:last-child {
+        padding-right: 0;
+      }
+    }
+  }
+
+  .widget {
+    margin-bottom: $spacing-large;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+// Site footer
+.site-footer {
+  background-color: $secondary-color;
+  color: $background-color;
+  padding: $spacing-large 0;
+  text-align: center;
+  font-size: 0.875rem;
+
+  a {
+    color: $background-color;
+
+    &:hover,
+    &:focus {
+      color: $accent-color;
+    }
+  }
+
+  p {
+    margin: 0;
+  }
+}

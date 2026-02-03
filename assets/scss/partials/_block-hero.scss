@@ -1,0 +1,104 @@
+// Hero Section
+.hero-section {
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: $spacing-large;
+  width: 100vw; // Full viewport width
+  margin-left: calc(-50vw + 50%); // Break out of container
+  margin-right: calc(-50vw + 50%); // Break out of container
+  
+  .wrap {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: $secondary-color;
+  z-index: 1;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  color: $background-color;
+  margin-bottom: $spacing-unit;
+  line-height: 1.2;
+  
+  @include respond-to(mobile) {
+    font-size: 2rem;
+  }
+}
+
+.hero-subheading {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: rgba($background-color, 0.9);
+  margin-bottom: $spacing-medium;
+  
+  @include respond-to(mobile) {
+    font-size: 1.25rem;
+  }
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  color: rgba($background-color, 0.85);
+  margin-bottom: $spacing-large;
+  
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.hero-button {
+  margin-top: $spacing-unit;
+}
+
+// Text alignment variations
+.hero-align-left {
+  .hero-content {
+    margin-left: 0;
+    text-align: left;
+  }
+}
+
+.hero-align-center {
+  .hero-content {
+    text-align: center;
+  }
+}
+
+.hero-align-right {
+  .hero-content {
+    margin-right: 0;
+    text-align: right;
+  }
+}

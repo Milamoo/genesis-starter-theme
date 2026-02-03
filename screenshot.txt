@@ -1,0 +1,8 @@
+# Screenshot
+
+To add a theme screenshot:
+1. Create a 1200x900px image showing your theme design
+2. Save it as `screenshot.png` in the theme root directory
+3. This helps users identify your theme in the WordPress admin
+
+The screenshot will appear in: Appearance → Themes

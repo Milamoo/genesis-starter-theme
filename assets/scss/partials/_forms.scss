@@ -1,0 +1,91 @@
+// Forms
+form {
+  margin-bottom: $spacing-unit;
+}
+
+label {
+  display: block;
+  margin-bottom: $spacing-small;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+input[type="tel"],
+input[type="date"],
+textarea,
+select {
+  width: 100%;
+  padding: $spacing-small $spacing-unit;
+  border: 1px solid $border-color;
+  border-radius: $border-radius-base;
+  font-family: $font-family-base;
+  font-size: 1rem;
+  line-height: $line-height-base;
+  @include transition(border-color);
+
+  &:focus {
+    outline: none;
+    border-color: $primary-color;
+  }
+}
+
+textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+select {
+  cursor: pointer;
+}
+
+// Checkbox and radio
+input[type="checkbox"],
+input[type="radio"] {
+  margin-right: $spacing-small;
+}
+
+// Comment form
+.comment-form {
+  label {
+    display: block;
+  }
+
+  .comment-form-author,
+  .comment-form-email,
+  .comment-form-url {
+    margin-bottom: $spacing-unit;
+  }
+
+  .comment-form-comment {
+    margin-bottom: $spacing-unit;
+
+    label {
+      margin-bottom: $spacing-small;
+    }
+  }
+}
+
+// Search form
+.search-form {
+  display: flex;
+  margin-bottom: $spacing-unit;
+
+  label {
+    flex: 1;
+    margin: 0;
+  }
+
+  input[type="search"] {
+    flex: 1;
+    border-radius: $border-radius-base 0 0 $border-radius-base;
+  }
+
+  .search-submit {
+    border-radius: 0 $border-radius-base $border-radius-base 0;
+  }
+}

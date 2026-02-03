@@ -1,0 +1,12 @@
+// Sidebar
+.sidebar {
+  font-size: 0.9375rem;
+
+  .widget {
+    margin-bottom: $spacing-large;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
